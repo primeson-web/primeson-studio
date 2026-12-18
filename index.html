@@ -186,6 +186,9 @@ table.crm{width:100%;border-collapse:collapse;font-size:14px}
 .calc-r .days{font-size:16px;font-weight:600;opacity:.85}
 .calc-r ul{list-style:none;font-size:14px;margin:22px 0;opacity:.85}
 .calc-r li{padding:3px 0}
+.calc-r .mo{display:none;margin-top:14px;font-family:Oswald,sans-serif;font-size:30px;font-weight:500}
+.calc-r .mo.on{display:block}
+.calc-r .mo small{display:block;font-family:Montserrat,sans-serif;font-size:13px;font-weight:600;opacity:.75}
 .calc-r .note{font-size:12px;opacity:.6;margin-top:14px}
 
 /* process */
@@ -276,7 +279,7 @@ footer{border-top:3px solid var(--line);padding:40px 0}
   <div class="wrap hd">
     <a href="#top" class="logo">MO<i class="grad-t">OD</i></a>
     <nav class="menu">
-      <a href="#cases">Кейси</a><a href="#demo">Як це працює</a><a href="#services">Послуги</a><a href="#calc">Калькулятор</a><a href="#process">Процес</a><a href="#about">Про нас</a><a href="#faq">FAQ</a>
+      <a href="#demo">Як це працює</a><a href="#services">Послуги</a><a href="#calc">Калькулятор</a><a href="#process">Процес</a><a href="#about">Про нас</a><a href="#faq">FAQ</a>
     </nav>
     <div class="hd-r">
       <div class="lang"><button data-l="uk" class="on">UA</button><button data-l="en">EN</button></div>
@@ -286,7 +289,7 @@ footer{border-top:3px solid var(--line);padding:40px 0}
   </div>
 </header>
 <div class="mnav">
-  <a href="#cases">Кейси</a><a href="#demo">Як це працює</a><a href="#services">Послуги</a><a href="#calc">Калькулятор</a><a href="#process">Процес</a><a href="#about">Про нас</a><a href="#faq">FAQ</a><a href="#cta">Обговорити проєкт</a>
+  <a href="#demo">Як це працює</a><a href="#services">Послуги</a><a href="#calc">Калькулятор</a><a href="#process">Процес</a><a href="#about">Про нас</a><a href="#faq">FAQ</a><a href="#cta">Обговорити проєкт</a>
 </div>
 
 <!-- 1. HERO -->
@@ -324,25 +327,6 @@ footer{border-top:3px solid var(--line);padding:40px 0}
   <span>Ресторани і кафе</span><span>Клініки</span><span>Салони краси</span><span>Будівництво і ремонт</span><span>Нерухомість</span><span>Автосервіси</span><span>Юристи</span><span>Освіта і курси</span><span>Готелі</span><span>Спорт і фітнес</span><span>Інтернет-магазини</span><span>B2B і виробництво</span><span>Логістика</span><span>Івенти</span>
 </div></div>
 
-<!-- 2. CASES -->
-<section id="cases">
-  <div class="wrap">
-    <div class="sec-h reveal">
-      <div><span class="kicker grad-t">Кейси</span><h2 class="h2">Роботи,<br>які вже живуть</h2></div>
-      <p class="lead" style="max-width:420px">Реальні проєкти й концепти. Цифри результатів додамо, коли клієнти дадуть згоду їх показати.</p>
-    </div>
-    <div class="cases">
-      <a class="card case reveal" href="#"><div class="pic p1"><div class="mock"><div class="bar"></div><div class="ln"></div><div class="ln" style="width:70%"></div><div class="bx"></div></div></div>
-        <div class="body"><span class="tag">Лендинг</span><h3>KYNG CUP</h3><p>Міжнародний турнір з тенісу і падел: реєстрація учасників, розклад, дві мови.</p><div class="meta"><em>Спорт</em><em>Форма реєстрації</em></div></div></a>
-      <a class="card case reveal" href="#"><div class="pic p2"><div class="mock"><div class="bar"></div><div class="bx" style="height:80px"></div><div class="ln"></div></div></div>
-        <div class="body"><span class="tag">Інтерактив</span><h3>Apex Room</h3><p>Інтерактивне демо для автоспорту: другий екран для глядачів трансляції.</p><div class="meta"><em>Розваги</em><em>React</em></div></div></a>
-      <a class="card case reveal" href="#"><div class="pic p3"><div class="mock"><div class="bar" style="width:60%"></div><div class="ln"></div><div class="ln"></div><div class="bx"></div></div></div>
-        <div class="body"><span class="tag">Агенція</span><h3>MOOD agency</h3><p>Сайт SMM-агенції з інтерактивним колесом знижок і заявками.</p><div class="meta"><em>Маркетинг</em><em>Гейміфікація</em></div></div></a>
-      <a class="card case reveal" href="#"><div class="pic p4"><div class="mock"><div class="bar"></div><div class="ln" style="width:50%"></div><div class="bx"></div><div class="ln"></div></div></div>
-        <div class="body"><span class="tag g">Концепт</span><h3>AI Coffee</h3><p>Лендинг кав'ярні з AI-агентом: замовлення і питання гостей обробляє бот.</p><div class="meta"><em>Кафе</em><em>Telegram-бот</em></div></div></a>
-    </div>
-  </div>
-</section>
 
 <!-- 3. WHY -->
 <section class="why" id="why">
@@ -420,10 +404,12 @@ footer{border-top:3px solid var(--line);padding:40px 0}
         <div class="grp"><h4>Додатково</h4><div class="opts" data-g="extra" data-multi>
           <div class="opt on" data-p="100" data-d="1">Заявки в Telegram</div><div class="opt" data-p="250" data-d="3">Інтеграція з CRM</div><div class="opt" data-p="350" data-d="5">Telegram-бот</div><div class="opt" data-p="150" data-d="2">Друга мова</div><div class="opt" data-p="300" data-d="4">Інтерактив / 3D</div><div class="opt" data-p="150" data-d="2">Тексти під ключ</div></div></div>
         <div class="grp" style="margin-bottom:0"><h4>Кількість сторінок: <span id="pgv">1</span></h4><input type="range" class="range" id="pg" min="1" max="15" value="1"></div>
+        <div class="grp" style="margin:28px 0 0"><h4>Маркетинг (щомісяця)</h4><div class="opts" data-g="mkt" data-multi>
+          <div class="opt" data-p="300">SMM-ведення</div><div class="opt" data-p="250">Таргет Facebook та Instagram</div><div class="opt" data-p="300">SEO-просування</div><div class="opt" data-p="250">Google Реклама</div></div></div>
       </div>
       <div class="card calc-r reveal">
         <div><span class="kicker grad-t">Орієнтовна вартість</span><div class="sum">$<span id="sum">500</span></div><div class="days">Термін: ~<span id="days">8</span> днів</div>
-          <ul id="sumList"></ul></div>
+          <div class="mo" id="mo">+ $<span id="moSum">0</span> / <span>міс</span><small>маркетинг</small></div><ul id="sumList"></ul></div>
         <div><a href="#cta" class="btn btn-grad" style="width:100%">Отримати точну ціну</a><p class="note">Приклад розрахунку. Остаточну ціну назвемо після короткої розмови.</p></div>
       </div>
     </div>
@@ -502,7 +488,7 @@ footer{border-top:3px solid var(--line);padding:40px 0}
   </div>
 </section>
 
-<footer><div class="wrap ft"><a href="#top" class="logo">MO<i class="grad-t">OD</i></a><nav><a href="#cases">Кейси</a><a href="#services">Послуги</a><a href="#calc">Калькулятор</a><a href="#faq">FAQ</a></nav><span>© 2026 MOOD</span></div></footer>
+<footer><div class="wrap ft"><a href="#top" class="logo">MO<i class="grad-t">OD</i></a><nav><a href="#services">Послуги</a><a href="#calc">Калькулятор</a><a href="#faq">FAQ</a></nav><span>© 2026 MOOD</span></div></footer>
 
 <script>
 window.I18N={
@@ -540,7 +526,7 @@ window.I18N={
 "Інтерактив і 3D":"Interactive & 3D","Ефектні елементи для брендів, яким важливо вирізнятись.":"Striking elements for brands that need to stand out.","3D-моделі товарів":"3D product models","Анімації":"Animations","Легка версія для телефонів":"Light version for phones",
 "Скільки коштує":"How much does","ваш сайт":"your website cost","Тип сайту":"Website type","Ваша сфера":"Your industry","Послуги":"Services","Медицина":"Healthcare","Ресторан":"Restaurant","Освіта":"Education","Інше":"Other",
 "Додатково":"Extras","Заявки в Telegram":"Leads to Telegram","Інтеграція з CRM":"CRM integration","Друга мова":"Second language","Інтерактив / 3D":"Interactive / 3D","Тексти під ключ":"Copywriting included",
-"Кількість сторінок:":"Number of pages:","стор.":"pages","Орієнтовна вартість":"Estimated price","Термін: ~":"Timeline: ~","днів":"days","Отримати точну ціну":"Get an exact quote","Приклад розрахунку. Остаточну ціну назвемо після короткої розмови.":"Sample estimate. We'll give the final price after a short call.",
+"Кількість сторінок:":"Number of pages:","Маркетинг (щомісяця)":"Marketing (monthly)","міс":"mo","маркетинг":"marketing","стор.":"pages","Орієнтовна вартість":"Estimated price","Термін: ~":"Timeline: ~","днів":"days","Отримати точну ціну":"Get an exact quote","Приклад розрахунку. Остаточну ціну назвемо після короткої розмови.":"Sample estimate. We'll give the final price after a short call.",
 "Від дзвінка":"From the first call","до першої заявки":"to the first lead","Розмова":"Call","Розбираємо бізнес, клієнтів і цілі сайту.":"We look at your business, clients and goals.","1 день":"1 day",
 "Структура":"Structure","План сторінок і тексти, які ведуть до заявки.":"Page plan and copy that leads to a request.","2–3 дні":"2–3 days","Дизайн":"Design","Макет для комп'ютера і телефона.":"Layout for desktop and mobile.","3–5 днів":"3–5 days",
 "Розробка":"Development","Верстка, форми, Telegram, CRM, аналітика.":"Coding, forms, Telegram, CRM, analytics.","5–15 днів":"5–15 days","Запуск":"Launch","Домен, тест заявок, навчання команди.":"Domain, lead testing, team training.","1–2 дні":"1–2 days",
@@ -619,6 +605,8 @@ function calc(){
   if(pages>1){sum+=(pages-1)*60;d+=Math.ceil((pages-1)/2);list.push([`+${pages-1} ${Lx('стор.')}`,(pages-1)*60])}
   ex.forEach(o=>{sum+=+o.dataset.p;d+=+o.dataset.d;list.push([o.textContent,+o.dataset.p])});
   document.getElementById('sum').textContent=sum.toLocaleString('en');document.getElementById('days').textContent=d;
+  const mk=[...document.querySelectorAll('[data-g=mkt] .opt.on')];let ms=0;mk.forEach(o=>{ms+=+o.dataset.p;list.push([o.textContent,+o.dataset.p+' / '+Lx('міс')])});
+  document.getElementById('moSum').textContent=ms;document.getElementById('mo').classList.toggle('on',ms>0);
   document.getElementById('sumList').innerHTML=list.map(([a,b])=>`<li>${a} — $${b}</li>`).join('');
 }
 
