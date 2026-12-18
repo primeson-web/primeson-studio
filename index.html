@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Primeson — сайти, які приводять заявки</title>
+<title>MOOD — сайти, які приводять заявки</title>
 <meta name="description" content="Сайти для бізнесу, які приводять заявки прямо в Telegram і CRM.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -158,6 +158,10 @@ table.crm{width:100%;border-collapse:collapse;font-size:14px}
 
 /* services */
 .svc-g{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc-g4{grid-template-columns:repeat(4,1fr)}
+.svc-sub{font-weight:900;text-transform:uppercase;font-size:clamp(22px,2.4vw,30px);color:var(--ink);margin:0 0 22px;display:flex;gap:14px;align-items:baseline}
+.svc-sub span{font-family:Oswald,sans-serif;font-weight:500}
+.svc-g+.svc-sub{margin-top:60px}
 .svc{padding:30px;position:relative;transition:transform .3s,box-shadow .3s}
 .svc:hover{transform:translateY(-6px);box-shadow:10px 10px 0 var(--rose)}
 .svc .ico{width:58px;height:58px;border-radius:16px;background:var(--grad);display:grid;place-items:center;font-size:26px;margin-bottom:20px}
@@ -236,7 +240,7 @@ footer{border-top:3px solid var(--line);padding:40px 0}
 .ft nav{display:flex;gap:20px;flex-wrap:wrap}
 
 /* responsive */
-@media (max-width:1100px){nav.menu{display:none}.burger{display:block}.proc{grid-template-columns:repeat(2,1fr)}.why-g,.svc-g,.rev-g{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:1100px){nav.menu{display:none}.burger{display:block}.proc{grid-template-columns:repeat(2,1fr)}.why-g,.svc-g,.svc-g4,.rev-g{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:860px){
   section{padding:80px 0}
   .hero{padding:120px 0 60px}
@@ -252,7 +256,7 @@ footer{border-top:3px solid var(--line);padding:40px 0}
   .hd .btn{display:none}
 }
 @media (max-width:560px){
-  .why-g,.svc-g,.rev-g,.proc{grid-template-columns:1fr}
+  .why-g,.svc-g,.svc-g4,.rev-g,.proc{grid-template-columns:1fr}
   .btn{height:56px;font-size:16px;padding:0 26px}
   .hero-btns .btn{width:100%}
   .stats{gap:26px}.stats b{font-size:32px}
@@ -270,7 +274,7 @@ footer{border-top:3px solid var(--line);padding:40px 0}
 
 <header>
   <div class="wrap hd">
-    <a href="#top" class="logo">Prime<i class="grad-t">son</i></a>
+    <a href="#top" class="logo">MO<i class="grad-t">OD</i></a>
     <nav class="menu">
       <a href="#cases">Кейси</a><a href="#demo">Як це працює</a><a href="#services">Послуги</a><a href="#calc">Калькулятор</a><a href="#process">Процес</a><a href="#about">Про нас</a><a href="#faq">FAQ</a>
     </nav>
@@ -346,7 +350,7 @@ footer{border-top:3px solid var(--line);padding:40px 0}
     <div class="reveal"><span class="kicker grad-t">Чому ми</span><h2 class="h2">Сайт, який<br><span class="grad-t">працює на продаж</span></h2></div>
     <div class="why-g">
       <div class="why-i reveal"><b class="grad-t">01</b><h3>Заявки не губляться</h3><p>Кожна заявка падає в Telegram і CRM одночасно. Нічого не залежить від того, чи хтось перевірив пошту.</p></div>
-      <div class="why-i reveal"><b class="grad-t">02</b><h3>Один розробник на все</h3><p>Сайт, бот, CRM і автоматизацію робить одна людина. Без зіпсованого телефону між підрядниками.</p></div>
+      <div class="why-i reveal"><b class="grad-t">02</b><h3>Одна команда на все</h3><p>Сайт, реклама, SMM, CRM і автоматизація в одних руках. Без зіпсованого телефону між підрядниками.</p></div>
       <div class="why-i reveal"><b class="grad-t">03</b><h3>Швидко на телефоні</h3><p>Більшість клієнтів заходить з телефону, тому сайт спершу робимо для нього.</p></div>
       <div class="why-i reveal"><b class="grad-t">04</b><h3>Дизайн, що запам'ятовується</h3><p>Анімації та інтерактив там, де вони допомагають продати, а не заради ефекту.</p></div>
       <div class="why-i reveal"><b class="grad-t">05</b><h3>Прозора ціна</h3><p>Вартість видно в калькуляторі ще до розмови. Фіксуємо її в договорі.</p></div>
@@ -383,7 +387,8 @@ footer{border-top:3px solid var(--line);padding:40px 0}
 <!-- 5. SERVICES -->
 <section id="services" style="background:var(--soft)">
   <div class="wrap">
-    <div class="sec-h reveal"><div><span class="kicker grad-t">Послуги</span><h2 class="h2">Що ми робимо</h2></div><p class="lead" style="max-width:420px">Від одного лендингу до повної системи продажів.</p></div>
+    <div class="sec-h reveal"><div><span class="kicker grad-t">Послуги</span><h2 class="h2">Що ми робимо</h2></div><p class="lead" style="max-width:420px">Робимо сайт і приводимо на нього клієнтів: розробка, реклама і просування.</p></div>
+    <h3 class="svc-sub reveal"><span class="grad-t">01</span> Розробка</h3>
     <div class="svc-g">
       <div class="card svc reveal"><div class="ico">🚀</div><h3>Лендинг</h3><p>Одна сторінка під одну послугу або рекламну кампанію.</p><ul><li>Форма із заявкою в Telegram</li><li>Аналітика і пікселі</li><li>Запуск від 7 днів</li></ul></div>
       <div class="card svc reveal"><div class="ico">🏢</div><h3>Сайт компанії</h3><p>Кілька сторінок: послуги, ціни, команда, контакти.</p><ul><li>Зручна адмінка</li><li>SEO-основа</li><li>Кілька мов</li></ul></div>
@@ -391,6 +396,13 @@ footer{border-top:3px solid var(--line);padding:40px 0}
       <div class="card svc reveal"><div class="ico">🤖</div><h3>Telegram-бот</h3><p>Запис, замовлення, відповіді на питання 24/7.</p><ul><li>Запис у календар</li><li>Розсилки</li><li>Оплата в боті</li></ul></div>
       <div class="card svc reveal"><div class="ico">📊</div><h3>CRM і автоматизація</h3><p>Заявки, етапи угод, нагадування менеджерам.</p><ul><li>Налаштування CRM</li><li>Інтеграція з сайтом</li><li>Звіти по продажах</li></ul></div>
       <div class="card svc reveal"><div class="ico">✨</div><h3>Інтерактив і 3D</h3><p>Ефектні елементи для брендів, яким важливо вирізнятись.</p><ul><li>3D-моделі товарів</li><li>Анімації</li><li>Легка версія для телефонів</li></ul></div>
+    </div>
+    <h3 class="svc-sub reveal"><span class="grad-t">02</span> Маркетинг і просування</h3>
+    <div class="svc-g svc-g4">
+      <div class="card svc reveal"><div class="ico">📱</div><h3>SMM-ведення</h3><p>Ведення Instagram, Facebook і TikTok: контент, який продає.</p><ul><li>Контент-план</li><li>Дизайн постів і сторіз</li><li>Відео Reels</li></ul></div>
+      <div class="card svc reveal"><div class="ico">🎯</div><h3>Таргет Facebook та Instagram</h3><p>Реклама на вашу аудиторію із заявками на сайт або в Direct.</p><ul><li>Налаштування кабінету і пікселя</li><li>Креативи і тести</li><li>Звіт по заявках</li></ul></div>
+      <div class="card svc reveal"><div class="ico">🔎</div><h3>SEO-просування</h3><p>Виводимо сайт у Google за запитами, за якими вас шукають клієнти.</p><ul><li>Аудит і семантика</li><li>Оптимізація сторінок</li><li>Google Business Profile</li></ul></div>
+      <div class="card svc reveal"><div class="ico">📢</div><h3>Google Реклама</h3><p>Пошукова реклама і YouTube: клієнти, які вже шукають вашу послугу.</p><ul><li>Пошукові кампанії</li><li>Ремаркетинг</li><li>Відстеження заявок</li></ul></div>
     </div>
   </div>
 </section>
@@ -490,7 +502,7 @@ footer{border-top:3px solid var(--line);padding:40px 0}
   </div>
 </section>
 
-<footer><div class="wrap ft"><a href="#top" class="logo">Prime<i class="grad-t">son</i></a><nav><a href="#cases">Кейси</a><a href="#services">Послуги</a><a href="#calc">Калькулятор</a><a href="#faq">FAQ</a></nav><span>© 2026 Primeson</span></div></footer>
+<footer><div class="wrap ft"><a href="#top" class="logo">MO<i class="grad-t">OD</i></a><nav><a href="#cases">Кейси</a><a href="#services">Послуги</a><a href="#calc">Калькулятор</a><a href="#faq">FAQ</a></nav><span>© 2026 MOOD</span></div></footer>
 
 <script>
 window.I18N={
@@ -507,7 +519,7 @@ window.I18N={
 "Концепт":"Concept","Лендинг кав'ярні з AI-агентом: замовлення і питання гостей обробляє бот.":"Coffee shop landing page with an AI agent: a bot handles orders and guest questions.","Кафе":"Café","Telegram-бот":"Telegram bot",
 "Чому ми":"Why us","Сайт, який":"A website that","працює на продаж":"works to sell",
 "Заявки не губляться":"No lost leads","Кожна заявка падає в Telegram і CRM одночасно. Нічого не залежить від того, чи хтось перевірив пошту.":"Every lead lands in Telegram and the CRM at once. Nothing depends on someone checking the inbox.",
-"Один розробник на все":"One developer for everything","Сайт, бот, CRM і автоматизацію робить одна людина. Без зіпсованого телефону між підрядниками.":"Website, bot, CRM and automation are built by one person. No broken telephone between contractors.",
+"Одна команда на все":"One team for everything","Сайт, реклама, SMM, CRM і автоматизація в одних руках. Без зіпсованого телефону між підрядниками.":"Website, ads, SMM, CRM and automation in one pair of hands. No broken telephone between contractors.",
 "Швидко на телефоні":"Fast on mobile","Більшість клієнтів заходить з телефону, тому сайт спершу робимо для нього.":"Most clients visit from a phone, so we design for mobile first.",
 "Дизайн, що запам'ятовується":"Memorable design","Анімації та інтерактив там, де вони допомагають продати, а не заради ефекту.":"Animation and interactivity where they help sell, not just for show.",
 "Прозора ціна":"Transparent pricing","Вартість видно в калькуляторі ще до розмови. Фіксуємо її в договорі.":"You see the price in the calculator before we talk. We fix it in the contract.",
@@ -519,7 +531,7 @@ window.I18N={
 "Записатись на консультацію":"Book a consultation","Дізнатись ціну":"Ask for a price","Замовити дзвінок":"Request a call","Надіслати заявку":"Send request",
 "Telegram власника":"Owner's Telegram","Тут з'явиться повідомлення про нову заявку":"A new lead notification will appear here","Клієнт":"Client","Запит":"Request","Етап":"Stage","Андрій":"Andrii","Марія":"Maria","Олена":"Olena","В роботі":"In progress","Оплачено":"Paid","Консультація":"Consultation","Нова":"New",
 "Клієнт отримає автоматичну відповідь: «Дякуємо, менеджер зв'яжеться з вами протягом 10 хвилин»":"The client gets an automatic reply: “Thank you, a manager will contact you within 10 minutes”",
-"Що ми робимо":"What we do","Від одного лендингу до повної системи продажів.":"From a single landing page to a complete sales system.",
+"Що ми робимо":"What we do","Робимо сайт і приводимо на нього клієнтів: розробка, реклама і просування.":"We build the website and bring clients to it: development, ads and promotion.","Розробка":"Development","Маркетинг і просування":"Marketing & promotion","SMM-ведення":"SMM management","Ведення Instagram, Facebook і TikTok: контент, який продає.":"Instagram, Facebook and TikTok management: content that sells.","Контент-план":"Content plan","Дизайн постів і сторіз":"Post and story design","Відео Reels":"Reels videos","Таргет Facebook та Instagram":"Facebook & Instagram ads","Реклама на вашу аудиторію із заявками на сайт або в Direct.":"Ads for your audience with leads to the website or Direct.","Налаштування кабінету і пікселя":"Ad account and pixel setup","Креативи і тести":"Creatives and tests","Звіт по заявках":"Lead reports","SEO-просування":"SEO promotion","Виводимо сайт у Google за запитами, за якими вас шукають клієнти.":"We rank your site in Google for the searches your clients use.","Аудит і семантика":"Audit and keywords","Оптимізація сторінок":"On-page optimization","Google Business Profile":"Google Business Profile","Google Реклама":"Google Ads","Пошукова реклама і YouTube: клієнти, які вже шукають вашу послугу.":"Search and YouTube ads: clients already looking for your service.","Пошукові кампанії":"Search campaigns","Ремаркетинг":"Remarketing","Відстеження заявок":"Lead tracking",
 "Одна сторінка під одну послугу або рекламну кампанію.":"One page for one service or ad campaign.","Форма із заявкою в Telegram":"Lead form to Telegram","Аналітика і пікселі":"Analytics and pixels","Запуск від 7 днів":"Launch from 7 days",
 "Сайт компанії":"Company website","Кілька сторінок: послуги, ціни, команда, контакти.":"Several pages: services, prices, team, contacts.","Зручна адмінка":"Easy admin panel","SEO-основа":"SEO basics","Кілька мов":"Multiple languages",
 "Інтернет-магазин":"Online store","Каталог, кошик, оплата і доставка.":"Catalog, cart, payment and delivery.","Оплата карткою":"Card payments","Замовлення в CRM":"Orders in CRM","Нова пошта":"Nova Poshta delivery",
@@ -547,7 +559,7 @@ window.I18N={
 "✈ Telegram":"✈ Telegram","✉ Email":"✉ Email","Телефон або Telegram":"Phone or Telegram","Як до вас звертатись":"Your name","+380 або @username":"+380 or @username","Наприклад, стоматологія":"For example, dentistry",
 "Дякуємо! Це макет, тому заявка поки нікуди не надіслана.":"Thank you! This is a mockup, so the request isn't sent anywhere yet.",
 "Сайти для бізнесу, які приводять заявки прямо в Telegram і CRM.":"Websites for business that bring leads straight to Telegram and CRM.",
-"Primeson — сайти, які приводять заявки":"Primeson — websites that bring you leads",
+"MOOD — сайти, які приводять заявки":"MOOD — websites that bring you leads",
 "Нова заявка":"New lead","Ваша заявка прийнята. Менеджер зв'яжеться з вами протягом 10 хвилин.":"Your request has been received. A manager will contact you within 10 minutes.","Клієнт отримав відповідь:":"The client got a reply:"
 };
 let LANG='uk';
@@ -563,7 +575,7 @@ function setLang(l){
   LANG=l;document.documentElement.lang=l;
   nodes.forEach(o=>{o.n.nodeValue=l==='uk'?o.raw:o.lead+I18N[o.k]+o.trail});
   phs.forEach(o=>o.e.placeholder=Lx(o.k));
-  document.title=Lx('Primeson — сайти, які приводять заявки');
+  document.title=Lx('MOOD — сайти, які приводять заявки');
   document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
   localStorage.setItem('lang',l);calc();
 }
