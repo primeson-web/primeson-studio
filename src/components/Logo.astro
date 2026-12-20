@@ -1,0 +1,11 @@
+---
+import { url } from '../lib/url';
+interface Props { class?: string }
+const { class: cls = '' } = Astro.props;
+---
+<a href={url()} class:list={['logo', cls]} aria-label="MOOD — на головну">MO<i class="grad-t">OD</i></a>
+
+<style>
+  .logo { font-weight: 900; font-size: 24px; text-transform: uppercase; letter-spacing: -0.02em; color: var(--ink); }
+  .logo i { font-style: normal; }
+</style>

@@ -1,0 +1,28 @@
+---
+import Logo from './Logo.astro';
+import { nav, site } from '../data/site';
+import { url } from '../lib/url';
+const home = url();
+const year = new Date().getFullYear();
+---
+<footer class="ft">
+  <div class="wrap ft-in">
+    <Logo />
+    <nav aria-label="Меню в підвалі">
+      {nav.map((i) => <a href={home + i.href}>{i.label}</a>)}
+    </nav>
+    <a href={site.instagram} target="_blank" rel="noopener">Instagram {site.instagramHandle}</a>
+    <span>© {year} MOOD</span>
+  </div>
+</footer>
+
+<style>
+  .ft { border-top: 3px solid var(--line); padding: 40px 0; }
+  .ft-in { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; font-weight: 600; font-size: 14px; }
+  .ft nav { display: flex; gap: 20px; flex-wrap: wrap; }
+  .ft a:not(.logo):hover { color: var(--pink); }
+  @media (max-width: 560px) {
+    .ft-in { flex-direction: column; align-items: flex-start; }
+    .ft nav { gap: 12px 20px; }
+  }
+</style>

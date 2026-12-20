@@ -1,0 +1,87 @@
+---
+import Logo from './Logo.astro';
+import { nav } from '../data/site';
+import { url } from '../lib/url';
+const home = url();
+---
+<header class="hd">
+  <div class="wrap hd-in">
+    <Logo />
+    <nav class="menu" aria-label="Головне меню">
+      {nav.map((i) => <a href={home + i.href}>{i.label}</a>)}
+    </nav>
+    <div class="hd-r">
+      <a href={home + '#cta'} class="btn btn-grad btn-sm hd-cta">Обговорити проєкт</a>
+      <button class="burger" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mnav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav id="mnav" class="mnav" aria-label="Меню" hidden>
+    {nav.map((i) => <a href={home + i.href}>{i.label}</a>)}
+    <a href={home + '#cta'} class="btn btn-grad">Обговорити проєкт</a>
+  </nav>
+</header>
+
+<script>
+  const btn = document.querySelector<HTMLButtonElement>('.burger');
+  const menu = document.getElementById('mnav');
+  if (btn && menu) {
+    const set = (open: boolean) => {
+      menu.hidden = !open;
+      btn.setAttribute('aria-expanded', String(open));
+      btn.setAttribute('aria-label', open ? 'Закрити меню' : 'Відкрити меню');
+      document.documentElement.classList.toggle('menu-open', open);
+    };
+    btn.addEventListener('click', () => set(menu.hidden));
+    menu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => set(false)));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) { set(false); btn.focus(); } });
+    matchMedia('(min-width: 1101px)').addEventListener('change', (e) => { if (e.matches) set(false); });
+  }
+</script>
+
+<style>
+  .hd {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+    background: rgba(255, 255, 255, 0.85);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #f0e6f2;
+  }
+  .hd-in { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: var(--hd-h); }
+  .menu { display: flex; gap: 26px; font-weight: 600; font-size: 14px; }
+  .menu a { position: relative; }
+  .menu a::after {
+    content: ''; position: absolute; left: 0; bottom: -4px; height: 2px; width: 0;
+    background: var(--grad); transition: width 0.25s;
+  }
+  .menu a:hover::after { width: 100%; }
+  .hd-r { display: flex; align-items: center; gap: 14px; }
+  .burger {
+    display: none; width: 44px; height: 44px; border-radius: 50%;
+    border: 2px solid var(--line); background: #fff;
+    flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+  }
+  .burger span { display: block; width: 18px; height: 2px; border-radius: 2px; background: var(--ink); transition: transform 0.25s, opacity 0.25s; }
+  .burger[aria-expanded='true'] span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+  .burger[aria-expanded='true'] span:nth-child(2) { opacity: 0; }
+  .burger[aria-expanded='true'] span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+  .mnav {
+    display: flex; flex-direction: column;
+    position: absolute; top: var(--hd-h); left: 0; right: 0;
+    max-height: calc(100dvh - var(--hd-h)); overflow-y: auto;
+    background: #fff; border-bottom: 3px solid var(--line);
+    padding: 10px 24px 24px;
+  }
+  .mnav[hidden] { display: none; }
+  .mnav a:not(.btn) { padding: 14px 0; font-weight: 800; font-size: 18px; border-bottom: 1px solid #f0e6f2; }
+  .mnav .btn { margin-top: 20px; }
+
+  @media (max-width: 1100px) {
+    .menu { display: none; }
+    .burger { display: flex; }
+  }
+  @media (max-width: 860px) {
+    .hd-cta { display: none; }
+  }
+</style>

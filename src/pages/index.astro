@@ -1,12 +1,26 @@
 ---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
 ---
-<html lang="uk">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>MOOD</title>
-  </head>
-  <body>
-    <h1>MOOD</h1>
-  </body>
-</html>
+<Base>
+  <section class="stub">
+    <div class="wrap">
+      <span class="kicker grad-t">MOOD digital agency</span>
+      <h1 class="h1">Твій бізнес <span class="grad-t">в надійних руках</span></h1>
+      <p class="lead">Сайт агенції MOOD у розробці. Поки що пиши нам в Instagram.</p>
+      <div class="btns">
+        <a href={site.instagram} class="btn btn-grad" target="_blank" rel="noopener">Написати в Instagram</a>
+        <a href={site.instagram} class="btn btn-line" target="_blank" rel="noopener"><span>{site.instagramHandle}</span></a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .stub { padding: calc(var(--hd-h) + 90px) 0 110px; min-height: 70vh; }
+  .btns { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 38px; }
+  @media (max-width: 560px) {
+    .stub { padding-top: calc(var(--hd-h) + 50px); }
+    .btns .btn { width: 100%; }
+  }
+</style>
